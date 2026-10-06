@@ -1,0 +1,7 @@
+# Preserve exact evidence bytes across checkouts, including original CSV CRLFs.
+/jev_pilot/** -text
+
+# Treat research documents and the request ledger as binary artifacts.
+*.pdf binary
+*.png binary
+*.sqlite binary

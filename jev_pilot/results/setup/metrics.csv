@@ -1,0 +1,5 @@
+arm,n,correct,accuracy,invalid,helpful,harmful,adopt_wrong_jev,reject_wrong_jev
+jev,10,2,0.2,1,0,1,7,0
+sol_alone,10,3,0.3,0,0,0,3,4
+sol_label,10,3,0.3,1,0,0,4,3
+sol_probs,10,4,0.4,1,1,0,4,3

@@ -1,0 +1,66 @@
+{
+  "excluded_case_ids": [
+    "376"
+  ],
+  "metrics": {
+    "jev": {
+      "accuracy": 0.4444444444444444,
+      "adopt_wrong_jev": 55,
+      "correct": 44,
+      "delta_ci95": [
+        -0.4444444444444444,
+        -0.24242424242424243
+      ],
+      "harmful": 36,
+      "helpful": 2,
+      "invalid": 0,
+      "n": 99,
+      "reject_wrong_jev": 0
+    },
+    "sol_alone": {
+      "accuracy": 0.7878787878787878,
+      "adopt_wrong_jev": 13,
+      "correct": 78,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "harmful": 0,
+      "helpful": 0,
+      "invalid": 0,
+      "n": 99,
+      "reject_wrong_jev": 42
+    },
+    "sol_label": {
+      "accuracy": 0.7171717171717171,
+      "adopt_wrong_jev": 21,
+      "correct": 71,
+      "delta_ci95": [
+        -0.13131313131313133,
+        -0.020202020202020204
+      ],
+      "harmful": 8,
+      "helpful": 1,
+      "invalid": 0,
+      "n": 99,
+      "reject_wrong_jev": 34
+    },
+    "sol_probs": {
+      "accuracy": 0.6363636363636364,
+      "adopt_wrong_jev": 29,
+      "correct": 63,
+      "delta_ci95": [
+        -0.23232323232323232,
+        -0.0707070707070707
+      ],
+      "harmful": 17,
+      "helpful": 2,
+      "invalid": 0,
+      "n": 99,
+      "reject_wrong_jev": 26
+    }
+  },
+  "n": 99,
+  "reason": "Exclude the paired case affected by the pre-reset subscription quota error; first outcomes remain unchanged in primary analysis.",
+  "secondary": true
+}

@@ -1,0 +1,170 @@
+{
+  "confidence_bins": [
+    {
+      "accuracy": 0.5,
+      "adopt_wrong_jev": 1,
+      "correct": 2,
+      "delta": 0.25,
+      "harmful": 0,
+      "helpful": 1,
+      "high": 0.5,
+      "invalid": 0,
+      "low": 0,
+      "n": 4,
+      "reject_wrong_jev": 2
+    },
+    {
+      "accuracy": 1.0,
+      "adopt_wrong_jev": 0,
+      "correct": 1,
+      "delta": 0.0,
+      "harmful": 0,
+      "helpful": 0,
+      "high": 0.65,
+      "invalid": 0,
+      "low": 0.5,
+      "n": 1,
+      "reject_wrong_jev": 1
+    },
+    {
+      "accuracy": 0.0,
+      "adopt_wrong_jev": 2,
+      "correct": 0,
+      "delta": 0.0,
+      "harmful": 0,
+      "helpful": 0,
+      "high": 0.8,
+      "invalid": 0,
+      "low": 0.65,
+      "n": 2,
+      "reject_wrong_jev": 0
+    },
+    {
+      "accuracy": 1.0,
+      "adopt_wrong_jev": 0,
+      "correct": 1,
+      "delta": 0.0,
+      "harmful": 0,
+      "helpful": 0,
+      "high": 0.9,
+      "invalid": 0,
+      "low": 0.8,
+      "n": 1,
+      "reject_wrong_jev": 0
+    },
+    {
+      "accuracy": null,
+      "adopt_wrong_jev": 0,
+      "correct": 0,
+      "delta": null,
+      "harmful": 0,
+      "helpful": 0,
+      "high": 0.95,
+      "invalid": 0,
+      "low": 0.9,
+      "n": 0,
+      "reject_wrong_jev": 0
+    },
+    {
+      "accuracy": 0.0,
+      "adopt_wrong_jev": 1,
+      "correct": 0,
+      "delta": 0.0,
+      "harmful": 0,
+      "helpful": 0,
+      "high": 1,
+      "invalid": 0,
+      "low": 0.95,
+      "n": 1,
+      "reject_wrong_jev": 0
+    }
+  ],
+  "confirmatory": false,
+  "decision": "Exploratory stage; no advancement decision.",
+  "discordant_cases": 4,
+  "metrics": {
+    "jev": {
+      "accuracy": 0.2,
+      "adopt_wrong_jev": 7,
+      "correct": 2,
+      "delta_ci95": [
+        -0.3,
+        0.0
+      ],
+      "harmful": 1,
+      "helpful": 0,
+      "invalid": 1,
+      "n": 10,
+      "reject_wrong_jev": 0
+    },
+    "sol_alone": {
+      "accuracy": 0.3,
+      "adopt_wrong_jev": 3,
+      "correct": 3,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "harmful": 0,
+      "helpful": 0,
+      "invalid": 0,
+      "n": 10,
+      "reject_wrong_jev": 4
+    },
+    "sol_label": {
+      "accuracy": 0.3,
+      "adopt_wrong_jev": 4,
+      "correct": 3,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "harmful": 0,
+      "helpful": 0,
+      "invalid": 1,
+      "n": 10,
+      "reject_wrong_jev": 3
+    },
+    "sol_probs": {
+      "accuracy": 0.4,
+      "adopt_wrong_jev": 4,
+      "correct": 4,
+      "delta_ci95": [
+        0.0,
+        0.3
+      ],
+      "harmful": 0,
+      "helpful": 1,
+      "invalid": 1,
+      "n": 10,
+      "reject_wrong_jev": 3
+    }
+  },
+  "repeat_stability": {},
+  "split": "setup",
+  "threshold": null,
+  "usage": {
+    "paid_cost_upper_bound_usd": 0.0030070739999999998,
+    "sol_api_price_counterfactual_usd": 0.5957944000000001,
+    "sol_input_tokens": 410515,
+    "sol_output_tokens": 1991
+  },
+  "workflow_latency": {
+    "jev": {
+      "median_seconds": 0.22027612500096438,
+      "n_successful": 9
+    },
+    "sol_alone": {
+      "median_seconds": 6.862683645998914,
+      "n_successful": 10
+    },
+    "sol_label": {
+      "median_seconds": 8.140675875001762,
+      "n_successful": 9
+    },
+    "sol_probs": {
+      "median_seconds": 8.910694959002285,
+      "n_successful": 9
+    }
+  }
+}

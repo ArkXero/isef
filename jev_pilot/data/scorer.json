@@ -1,0 +1,1762 @@
+[
+  {
+    "answer": "B",
+    "case_id": "29",
+    "final_diagnosis": "IgG4-related rhinosinusitis with concurrent Streptococcus constellatus bacterial rhinosinusitis",
+    "option_mapping": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "645",
+    "final_diagnosis": "Abdominal epilepsy as sequela of COVID-19",
+    "option_mapping": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "602",
+    "final_diagnosis": "Tumoral Calcinosis (Normophosphatemic subtype)",
+    "option_mapping": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "681",
+    "final_diagnosis": "Familial myocardial amyloidosis (transthyretin amyloidosis type [ATTR])",
+    "option_mapping": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "820",
+    "final_diagnosis": "Traumatic hemopneumothorax with pulmonary hemorrhage",
+    "option_mapping": {
+      "A": "C",
+      "B": "D",
+      "C": "A",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "770",
+    "final_diagnosis": "Leptospirosis with severe pneumonia, acute kidney injury, and acute liver injury",
+    "option_mapping": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "691",
+    "final_diagnosis": "Ruxolitinib discontinuation syndrome (RDS) with severe acute respiratory distress syndrome (ARDS) complicated by spontaneous splenic rupture",
+    "option_mapping": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "862",
+    "final_diagnosis": "Mesalazine-induced interstitial pneumonia",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "710",
+    "final_diagnosis": "Atypical popliteal cyst",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "405",
+    "final_diagnosis": "Acute aortic occlusion (AAO) secondary to thrombosis of an underlying aortic plaque",
+    "option_mapping": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "573",
+    "final_diagnosis": "Chronic Myelogenous Leukemia in Lymphoid Blast Crisis",
+    "option_mapping": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "716",
+    "final_diagnosis": "Nonseminomatous germ cell tumor metastatic to the lymph nodes, liver and bone marrow (stage T4 N3 M1b)",
+    "option_mapping": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "375",
+    "final_diagnosis": "Herpes vegetans",
+    "option_mapping": {
+      "A": "D",
+      "B": "C",
+      "C": "A",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "451",
+    "final_diagnosis": "Congenital cholesteatoma with fistula formation in the setting of otomandibular syndrome",
+    "option_mapping": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "616",
+    "final_diagnosis": "Celiacomesenteric trunk and superior mesenteric artery dissection",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "447",
+    "final_diagnosis": "Immune checkpoint inhibitor-induced generalized morphea",
+    "option_mapping": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "741",
+    "final_diagnosis": "Primary acinic cell carcinoma of the breast",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "50",
+    "final_diagnosis": "Inverse psoriasiform eruption with secondary impetiginization",
+    "option_mapping": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "698",
+    "final_diagnosis": "Concurrent pulmonary and cerebral mucormycosis",
+    "option_mapping": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "455",
+    "final_diagnosis": "Congenital disseminated pyogenic granuloma (CDPG)",
+    "option_mapping": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "37",
+    "final_diagnosis": "Cutaneous plasmablastic posttransplantation lymphoproliferative disorder (pPTLD)",
+    "option_mapping": {
+      "A": "C",
+      "B": "A",
+      "C": "D",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "629",
+    "final_diagnosis": "Complement-mediated atypical hemolytic uremic syndrome (aHUS) precipitated by recurrent alcohol-induced pancreatitis",
+    "option_mapping": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "240",
+    "final_diagnosis": "Permanent facial palsy and mixed hearing loss secondary to aural irrigation complications",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "462",
+    "final_diagnosis": "Mycobacterium marinum endophthalmitis",
+    "option_mapping": {
+      "A": "C",
+      "B": "B",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "557",
+    "final_diagnosis": "Persistent pityriasis rosea (PPR)",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "111",
+    "final_diagnosis": "Inverse lichen planus",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "822",
+    "final_diagnosis": "Pheochromocytoma presenting as left adrenal incidentaloma with diffuse alveolar hemorrhage",
+    "option_mapping": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "558",
+    "final_diagnosis": "Hydrophilic polymer embolism causing severe left pulmonary artery stenosis with calcification",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "525",
+    "final_diagnosis": "Small cell lung carcinoma (SCLC) with extensive stage IV disease",
+    "option_mapping": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "106",
+    "final_diagnosis": "Chronically retained intravitreal air with altitude-dependent ocular pain",
+    "option_mapping": {
+      "A": "D",
+      "B": "A",
+      "C": "C",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "540",
+    "final_diagnosis": "Acute Oxalate Nephropathy",
+    "option_mapping": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "381",
+    "final_diagnosis": "Good syndrome",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "175",
+    "final_diagnosis": "Bidirectional ventricular tachycardia (BVT) induced by cocaine use with associated myocardial injury",
+    "option_mapping": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "508",
+    "final_diagnosis": "Subcutaneous panniculitis-like T-cell lymphoma (SPTCL) with hemophagocytic lymphohistiocytosis (HLH)",
+    "option_mapping": {
+      "A": "C",
+      "B": "B",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "582",
+    "final_diagnosis": "Extrahepatic cholangiocarcinoma with paraneoplastic myositis",
+    "option_mapping": {
+      "A": "A",
+      "B": "D",
+      "C": "B",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "774",
+    "final_diagnosis": "Klebsiella pneumoniae invasive syndrome with multiple organ involvement (liver, lungs, kidneys, and brain) complicated by extensive cerebral infarction and pneumocephalus",
+    "option_mapping": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "290",
+    "final_diagnosis": "Wellens syndrome with critical left anterior descending coronary artery stenosis",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "565",
+    "final_diagnosis": "ALK-positive lung adenocarcinoma with paraneoplastic RS3PE (Remitting Seronegative Symmetrical Synovitis with Pitting Edema)",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "580",
+    "final_diagnosis": "T-cell prolymphocytic leukemia (T-PLL)",
+    "option_mapping": {
+      "A": "C",
+      "B": "D",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "366",
+    "final_diagnosis": "Primary intralymphatic histiocytosis (ILH) of the larynx",
+    "option_mapping": {
+      "A": "A",
+      "B": "D",
+      "C": "B",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "802",
+    "final_diagnosis": "ALK-positive advanced lung adenocarcinoma with transformation to small cell lung cancer",
+    "option_mapping": {
+      "A": "C",
+      "B": "D",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "17",
+    "final_diagnosis": "Nodular amyloid",
+    "option_mapping": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "178",
+    "final_diagnosis": "Acute lymphoblastic leukemia relapse",
+    "option_mapping": {
+      "A": "A",
+      "B": "D",
+      "C": "C",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "412",
+    "final_diagnosis": "Hair follicle nevus",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "201",
+    "final_diagnosis": "Reed syndrome (Multiple cutaneous and uterine leiomyomatosis - MCUL)",
+    "option_mapping": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "825",
+    "final_diagnosis": "Mixed infection of Mycobacterium marinum and Candida dubliniensis",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "514",
+    "final_diagnosis": "Effusive-constrictive pericarditis",
+    "option_mapping": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "263",
+    "final_diagnosis": "EBV-positive plasmacytoma in immunocompetent patient (EPIC)",
+    "option_mapping": {
+      "A": "D",
+      "B": "A",
+      "C": "C",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "54",
+    "final_diagnosis": "Macular lymphocytic arteritis",
+    "option_mapping": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "327",
+    "final_diagnosis": "Ipilimumab-associated bilateral serous retinal detachments due to choroidal vascular injury",
+    "option_mapping": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "85",
+    "final_diagnosis": "Rosacea-like angiosarcoma (Cutaneous angiosarcoma, stage IIB - T2aN0M0G2)",
+    "option_mapping": {
+      "A": "C",
+      "B": "D",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "524",
+    "final_diagnosis": "Acute embolic stroke due to clot formation in retained Impella graft",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "707",
+    "final_diagnosis": "Diffuse panbronchiolitis (DPB)",
+    "option_mapping": {
+      "A": "A",
+      "B": "D",
+      "C": "B",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "867",
+    "final_diagnosis": "Type I cystic pleuropulmonary blastoma (PPB)",
+    "option_mapping": {
+      "A": "C",
+      "B": "B",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "810",
+    "final_diagnosis": "Pulmonary coinfection with Cedecea lapagei and Aspergillus sydowii",
+    "option_mapping": {
+      "A": "C",
+      "B": "A",
+      "C": "D",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "507",
+    "final_diagnosis": "Primary isolated cardiac myeloid sarcoma",
+    "option_mapping": {
+      "A": "C",
+      "B": "D",
+      "C": "A",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "724",
+    "final_diagnosis": "Type A thymoma with MINOCA (Myocardial Infarction with Non-Obstructive Coronary Arteries)",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "153",
+    "final_diagnosis": "Halo scalp ring (pressure necrosis)",
+    "option_mapping": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "317",
+    "final_diagnosis": "Pyoderma vegetans",
+    "option_mapping": {
+      "A": "C",
+      "B": "B",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "694",
+    "final_diagnosis": "Parkinson's Disease",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "858",
+    "final_diagnosis": "Thoracic splenosis",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "612",
+    "final_diagnosis": "Bilateral hypoglossal nerve palsy due to colorectal cancer metastases to skull base",
+    "option_mapping": {
+      "A": "D",
+      "B": "A",
+      "C": "C",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "576",
+    "final_diagnosis": "Scurvy (Vitamin C Deficiency)",
+    "option_mapping": {
+      "A": "C",
+      "B": "B",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "505",
+    "final_diagnosis": "Giant Cell Arteritis (GCA) induced by immune checkpoint inhibitors",
+    "option_mapping": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "730",
+    "final_diagnosis": "Organized thrombus formation on native bicuspid aortic valve with ascending aortic aneurysm",
+    "option_mapping": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "857",
+    "final_diagnosis": "Portopulmonary Hypertension due to idiopathic non-cirrhotic portal hypertension",
+    "option_mapping": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "732",
+    "final_diagnosis": "Multiple liver abscesses infected by Fusobacterium necrophorum",
+    "option_mapping": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "815",
+    "final_diagnosis": "Pityriasis rubra pilaris (PRP) with secondary Kaposi's varicelliform eruption (KVE) and methicillin-resistant Staphylococcus aureus (MRSA) infections",
+    "option_mapping": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "608",
+    "final_diagnosis": "Isolated cardiac sarcoidosis",
+    "option_mapping": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "562",
+    "final_diagnosis": "Quadricuspid aortic valve stenosis in Noonan syndrome with acromegaly",
+    "option_mapping": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "93",
+    "final_diagnosis": "Type 2 myocardial infarction secondary to right coronary artery vasospasm",
+    "option_mapping": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "574",
+    "final_diagnosis": "Mixed Langerhans cell histiocytosis (LCH) and Erdheim-Chester disease (ECD) with renovascular hypertension",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "817",
+    "final_diagnosis": "Idiopathic Hemihypertrophy (IH)",
+    "option_mapping": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "228",
+    "final_diagnosis": "Primary systemic (AL) amyloidosis",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "25",
+    "final_diagnosis": "Drug-induced bilateral choroidal detachment",
+    "option_mapping": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "701",
+    "final_diagnosis": "Arteriocolonic fistula of Inferior Mesenteric Artery Aneurysm (IMAA)",
+    "option_mapping": {
+      "A": "A",
+      "B": "D",
+      "C": "C",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "237",
+    "final_diagnosis": "Intergluteal and sacral hyperhidrosis",
+    "option_mapping": {
+      "A": "D",
+      "B": "A",
+      "C": "C",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "587",
+    "final_diagnosis": "PARP inhibitor-induced interstitial lung disease (ILD)",
+    "option_mapping": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "706",
+    "final_diagnosis": "Non-traumatic acute bilateral compartment syndrome with rhabdomyolysis",
+    "option_mapping": {
+      "A": "C",
+      "B": "B",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "686",
+    "final_diagnosis": "Dilated cardiomyopathy",
+    "option_mapping": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "738",
+    "final_diagnosis": "Severe congenital neutropenia (SCN) with hepatic abscess caused by Staphylococcus aureus",
+    "option_mapping": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "613",
+    "final_diagnosis": "Jejunal diverticulitis",
+    "option_mapping": {
+      "A": "D",
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "34",
+    "final_diagnosis": "Toxic encephalopathy due to systemic absorption of topical ketamine-amitriptyline-lidocaine compound",
+    "option_mapping": {
+      "A": "A",
+      "B": "D",
+      "C": "C",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "809",
+    "final_diagnosis": "Pseudohypoglycemia secondary to PEG-rhG-CSF administration in a patient with small cell lung cancer",
+    "option_mapping": {
+      "A": "D",
+      "B": "C",
+      "C": "A",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "685",
+    "final_diagnosis": "Chemotherapy-induced sinus arrhythmia with cardiotoxicity",
+    "option_mapping": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "532",
+    "final_diagnosis": "Interatrial septal lipoma causing Superior Vena Cava (SVC) compression",
+    "option_mapping": {
+      "A": "C",
+      "B": "A",
+      "C": "D",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "376",
+    "final_diagnosis": "Brugada phenocopy induced by hyperkalemia",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "492",
+    "final_diagnosis": "Granulomatous Sarcoid Aortitis",
+    "option_mapping": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "199",
+    "final_diagnosis": "Mpox",
+    "option_mapping": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "394",
+    "final_diagnosis": "Meningocele (open type of spinal dysraphism)",
+    "option_mapping": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "804",
+    "final_diagnosis": "Fulminant giant cell myocarditis",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "776",
+    "final_diagnosis": "Intraneural perineurioma of the left sciatic nerve",
+    "option_mapping": {
+      "A": "A",
+      "B": "D",
+      "C": "B",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "86",
+    "final_diagnosis": "Sinus node dysfunction in the donor heart's right atrium",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "595",
+    "final_diagnosis": "Platypnea-Orthodeoxia Syndrome due to Patent Foramen Ovale",
+    "option_mapping": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "662",
+    "final_diagnosis": "Kikuchi-Fujimoto disease (KFD) complicated by hemophagocytosis and aseptic meningitis",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "674",
+    "final_diagnosis": "Intradural extramedullary tailgut cyst",
+    "option_mapping": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "202",
+    "final_diagnosis": "Type B lactic acidosis secondary to diffuse large B-cell lymphoma",
+    "option_mapping": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "173",
+    "final_diagnosis": "Netherton syndrome",
+    "option_mapping": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "545",
+    "final_diagnosis": "Leptomeningeal Immunoglobulin G4–Related Disease (IgG4-RD)",
+    "option_mapping": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "749",
+    "final_diagnosis": "Interface fluid syndrome (IFS) secondary to Posner Schlossman Syndrome (PSS)",
+    "option_mapping": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "32",
+    "final_diagnosis": "Extrafacial granuloma faciale",
+    "option_mapping": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "151",
+    "final_diagnosis": "Large middle cerebral artery territory embolic stroke",
+    "option_mapping": {
+      "A": "D",
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "303",
+    "final_diagnosis": "Cutaneous Bacillus cereus infection with bacteremia",
+    "option_mapping": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "539",
+    "final_diagnosis": "Pancreatitis, Panniculitis, and Polyarthritis (PPP) syndrome secondary to pancreatic-venous fistula associated with intraductal papillary mucinous neoplasm (IPMN)",
+    "option_mapping": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "886",
+    "final_diagnosis": "Colonic extramedullary hematopoiesis in myelofibrosis",
+    "option_mapping": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "746",
+    "final_diagnosis": "Obstructive pneumonia due to bronchial foreign body (fish bone)",
+    "option_mapping": {
+      "A": "A",
+      "B": "D",
+      "C": "C",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "398",
+    "final_diagnosis": "Poikilodermatous plaque-like hemangioma (PPH)",
+    "option_mapping": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "543",
+    "final_diagnosis": "Legionella myocarditis",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "877",
+    "final_diagnosis": "Diffuse type of liver metastasis from renal cell carcinoma",
+    "option_mapping": {
+      "A": "C",
+      "B": "D",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "294",
+    "final_diagnosis": "Mucinous nevus",
+    "option_mapping": {
+      "A": "C",
+      "B": "D",
+      "C": "A",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "367",
+    "final_diagnosis": "Ciliary body myxoma",
+    "option_mapping": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "863",
+    "final_diagnosis": "Primary Hypereosinophilic Syndrome (HES)",
+    "option_mapping": {
+      "A": "C",
+      "B": "D",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "194",
+    "final_diagnosis": "Hyperoleon within a lamellar macular hole",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "185",
+    "final_diagnosis": "Prurigo pigmentosa",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "773",
+    "final_diagnosis": "Idiopathic Pulmonary Arterial Hypertension (IPAH) with Patent Foramen Ovale (PFO)",
+    "option_mapping": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "766",
+    "final_diagnosis": "Myopericarditis with cardiac conduction system involvement due to monkeypox virus infection with concurrent Lyme disease",
+    "option_mapping": {
+      "A": "C",
+      "B": "B",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "393",
+    "final_diagnosis": "Wallerian degeneration of the superior cerebellar peduncle following cerebellar hemorrhage",
+    "option_mapping": {
+      "A": "D",
+      "B": "A",
+      "C": "C",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "502",
+    "final_diagnosis": "Delayed Post-transfusion Hyperhemolysis Syndrome",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "422",
+    "final_diagnosis": "Atrial flutter with 1:1 conduction and QRS widening due to propafenone",
+    "option_mapping": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "437",
+    "final_diagnosis": "Masquerading bundle-branch block (MBBB) with progression to advanced atrioventricular block",
+    "option_mapping": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "583",
+    "final_diagnosis": "Surfer's Myelopathy",
+    "option_mapping": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "848",
+    "final_diagnosis": "Disseminated Mycobacterium kansasii infection",
+    "option_mapping": {
+      "A": "D",
+      "B": "A",
+      "C": "C",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "431",
+    "final_diagnosis": "Stage IIIC (T4aN3) melanoma with satellite metastases",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "362",
+    "final_diagnosis": "Pemphigus herpetiformis",
+    "option_mapping": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "531",
+    "final_diagnosis": "VEXAS syndrome with nonischemic cardiomyopathy",
+    "option_mapping": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "601",
+    "final_diagnosis": "Acinic cell carcinoma (ACC) with high-grade transformation and ACTH-dependent Cushing syndrome",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "435",
+    "final_diagnosis": "Cutaneous macroglobulinosis associated with Waldenström macroglobulinemia",
+    "option_mapping": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "149",
+    "final_diagnosis": "Giant cell tumor of soft tissue (GCT-ST)",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "319",
+    "final_diagnosis": "Annular erythema of infancy (AEI)",
+    "option_mapping": {
+      "A": "C",
+      "B": "A",
+      "C": "D",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "181",
+    "final_diagnosis": "Benign lymphangioendothelioma (BLAE)",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "526",
+    "final_diagnosis": "Metastatic pancreatic neuroendocrine tumor with transformation from gastrinoma to ectopic ACTH-secreting tumor",
+    "option_mapping": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "808",
+    "final_diagnosis": "Pulmonary Aspergillosis caused by Aspergillus quadrilineatus",
+    "option_mapping": {
+      "A": "C",
+      "B": "D",
+      "C": "A",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "130",
+    "final_diagnosis": "Petrified ear",
+    "option_mapping": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "458",
+    "final_diagnosis": "LMNA-mediated atrioventricular block with tachyarrhythmias",
+    "option_mapping": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "771",
+    "final_diagnosis": "Post-COVID-19 syndrome with osteoarticular and neurological manifestations",
+    "option_mapping": {
+      "A": "D",
+      "B": "C",
+      "C": "A",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "859",
+    "final_diagnosis": "Hyaluronic acid filler-induced systemic complications (respiratory failure and encephalopathy)",
+    "option_mapping": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "89",
+    "final_diagnosis": "Accelerated atrioventricular junctional tachycardia with isorhythmic atrioventricular dissociation",
+    "option_mapping": {
+      "A": "C",
+      "B": "D",
+      "C": "A",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "426",
+    "final_diagnosis": "Cutaneous B-cell pseudolymphoma (CBPL)",
+    "option_mapping": {
+      "A": "D",
+      "B": "A",
+      "C": "C",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "898",
+    "final_diagnosis": "Stage IV (cT3N3M1a) Squamous Cell Carcinoma of the lung with ALK and ROS1 double rearrangement",
+    "option_mapping": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "265",
+    "final_diagnosis": "Hypotrichosis simplex of the scalp (OMIM 618275)",
+    "option_mapping": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "27",
+    "final_diagnosis": "Histiocytoid Sweet syndrome",
+    "option_mapping": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "423",
+    "final_diagnosis": "Leptomeningeal lymphoplasmacytic lymphoma (LPL)",
+    "option_mapping": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "628",
+    "final_diagnosis": "Peri-infarction pericarditis (PIP)",
+    "option_mapping": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "51",
+    "final_diagnosis": "Bidirectional ventricular tachycardia due to digoxin effect with concurrent hypokalemia",
+    "option_mapping": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "791",
+    "final_diagnosis": "Hereditary myopathy with early respiratory failure (HMERF)",
+    "option_mapping": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "668",
+    "final_diagnosis": "Non-convulsive seizures (NCSs)",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "708",
+    "final_diagnosis": "Unbalanced complex chromosomal rearrangement (CCR) with 8p23.1 duplication syndrome",
+    "option_mapping": {
+      "A": "C",
+      "B": "D",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "248",
+    "final_diagnosis": "Umbilical mucosal polyp",
+    "option_mapping": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "892",
+    "final_diagnosis": "Glycogen Storage Disease Type IXc",
+    "option_mapping": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "846",
+    "final_diagnosis": "Combined dabigatran and apixaban-induced coagulopathy with traumatic hematoma",
+    "option_mapping": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "278",
+    "final_diagnosis": "Cutaneous metastatic mucinous carcinoma from rectal carcinoma",
+    "option_mapping": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "330",
+    "final_diagnosis": "Trifascicular block (Right bundle-branch block with alternating left anterior and left posterior fascicular block)",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "351",
+    "final_diagnosis": "Anterior thalamic encephalomalacia with transsynaptic degeneration of the limbic system",
+    "option_mapping": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "768",
+    "final_diagnosis": "Concurrent Campylobacter coli enteritis and Campylobacter fetus bacteremia complicated by discitis and cardiac implantable electronic device (CIED)-related endocarditis",
+    "option_mapping": {
+      "A": "D",
+      "B": "C",
+      "C": "A",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "361",
+    "final_diagnosis": "Slow-fast atrioventricular nodal reentry tachycardia (AVNRT)",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "365",
+    "final_diagnosis": "Fibrosis and ulceration caused by meperidine",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "D",
+    "case_id": "407",
+    "final_diagnosis": "Isolated multifocal choroidal emboli due to calcium hydroxyapatite filler injection",
+    "option_mapping": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    }
+  },
+  {
+    "answer": "B",
+    "case_id": "200",
+    "final_diagnosis": "Ocular syphilis with choroidal gumma",
+    "option_mapping": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    }
+  },
+  {
+    "answer": "C",
+    "case_id": "30",
+    "final_diagnosis": "Nevocytic ciliary body nevus with extrascleral extension",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    }
+  },
+  {
+    "answer": "A",
+    "case_id": "560",
+    "final_diagnosis": "Graves' disease with thyroid storm",
+    "option_mapping": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    }
+  }
+]

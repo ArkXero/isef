@@ -1,0 +1,162 @@
+{
+  "correct": 3,
+  "invalid": 0,
+  "median_latency_seconds": 6.862683645998914,
+  "n": 10,
+  "paid_usd": 0,
+  "rows": [
+    {
+      "case_id": "29",
+      "gold": "B",
+      "jev": null,
+      "latency_seconds": 12.04966845799936,
+      "sol_alone": "B",
+      "status": "ok",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 16166,
+        "output_tokens": 45,
+        "reasoning_output_tokens": 28
+      }
+    },
+    {
+      "case_id": "645",
+      "gold": "A",
+      "jev": null,
+      "latency_seconds": 11.418712792001315,
+      "sol_alone": "B",
+      "status": "ok",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 14460,
+        "output_tokens": 133,
+        "reasoning_output_tokens": 116
+      }
+    },
+    {
+      "case_id": "602",
+      "gold": "C",
+      "jev": null,
+      "latency_seconds": 11.110748458999296,
+      "sol_alone": "D",
+      "status": "ok",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 9216,
+        "input_tokens": 14462,
+        "output_tokens": 118,
+        "reasoning_output_tokens": 101
+      }
+    },
+    {
+      "case_id": "681",
+      "gold": "B",
+      "jev": null,
+      "latency_seconds": 4.658714249999321,
+      "sol_alone": "A",
+      "status": "ok",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 14390,
+        "output_tokens": 15,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "case_id": "820",
+      "gold": "C",
+      "jev": null,
+      "latency_seconds": 6.030812375000096,
+      "sol_alone": "C",
+      "status": "ok",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 14316,
+        "output_tokens": 34,
+        "reasoning_output_tokens": 17
+      }
+    },
+    {
+      "case_id": "770",
+      "gold": "C",
+      "jev": null,
+      "latency_seconds": 5.899409040997853,
+      "sol_alone": "D",
+      "status": "ok",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 14400,
+        "output_tokens": 55,
+        "reasoning_output_tokens": 38
+      }
+    },
+    {
+      "case_id": "691",
+      "gold": "C",
+      "jev": null,
+      "latency_seconds": 5.5313187499996275,
+      "sol_alone": "B",
+      "status": "ok",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 14567,
+        "output_tokens": 52,
+        "reasoning_output_tokens": 35
+      }
+    },
+    {
+      "case_id": "862",
+      "gold": "B",
+      "jev": null,
+      "latency_seconds": 5.617206833001546,
+      "sol_alone": "C",
+      "status": "ok",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 14592,
+        "output_tokens": 46,
+        "reasoning_output_tokens": 29
+      }
+    },
+    {
+      "case_id": "710",
+      "gold": "C",
+      "jev": null,
+      "latency_seconds": 7.694554916997731,
+      "sol_alone": "A",
+      "status": "ok",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 14399,
+        "output_tokens": 63,
+        "reasoning_output_tokens": 46
+      }
+    },
+    {
+      "case_id": "405",
+      "gold": "D",
+      "jev": null,
+      "latency_seconds": 9.186620000000403,
+      "sol_alone": "D",
+      "status": "ok",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 12672,
+        "input_tokens": 14439,
+        "output_tokens": 86,
+        "reasoning_output_tokens": 69
+      }
+    }
+  ],
+  "scope": "Setup Sol-alone only; not the paired experiment or holdout result.",
+  "sol_input_tokens": 146191,
+  "sol_output_tokens": 647
+}

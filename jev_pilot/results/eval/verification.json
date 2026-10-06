@@ -1,0 +1,163 @@
+{
+  "coverage": [
+    {
+      "arm": "jev",
+      "n": 50,
+      "repeat": 0,
+      "split": "dev"
+    },
+    {
+      "arm": "sol_alone",
+      "n": 50,
+      "repeat": 0,
+      "split": "dev"
+    },
+    {
+      "arm": "sol_label",
+      "n": 50,
+      "repeat": 0,
+      "split": "dev"
+    },
+    {
+      "arm": "sol_probs",
+      "n": 50,
+      "repeat": 0,
+      "split": "dev"
+    },
+    {
+      "arm": "jev",
+      "n": 100,
+      "repeat": 0,
+      "split": "eval"
+    },
+    {
+      "arm": "sol_alone",
+      "n": 100,
+      "repeat": 0,
+      "split": "eval"
+    },
+    {
+      "arm": "sol_label",
+      "n": 100,
+      "repeat": 0,
+      "split": "eval"
+    },
+    {
+      "arm": "sol_probs",
+      "n": 100,
+      "repeat": 0,
+      "split": "eval"
+    },
+    {
+      "arm": "jev",
+      "n": 20,
+      "repeat": 1,
+      "split": "eval"
+    },
+    {
+      "arm": "sol_alone",
+      "n": 20,
+      "repeat": 1,
+      "split": "eval"
+    },
+    {
+      "arm": "sol_label",
+      "n": 20,
+      "repeat": 1,
+      "split": "eval"
+    },
+    {
+      "arm": "sol_probs",
+      "n": 20,
+      "repeat": 1,
+      "split": "eval"
+    },
+    {
+      "arm": "jev",
+      "n": 20,
+      "repeat": 2,
+      "split": "eval"
+    },
+    {
+      "arm": "sol_alone",
+      "n": 20,
+      "repeat": 2,
+      "split": "eval"
+    },
+    {
+      "arm": "sol_label",
+      "n": 20,
+      "repeat": 2,
+      "split": "eval"
+    },
+    {
+      "arm": "sol_probs",
+      "n": 20,
+      "repeat": 2,
+      "split": "eval"
+    },
+    {
+      "arm": "jev",
+      "n": 10,
+      "repeat": 0,
+      "split": "setup"
+    },
+    {
+      "arm": "sol_alone",
+      "n": 10,
+      "repeat": 0,
+      "split": "setup"
+    },
+    {
+      "arm": "sol_label",
+      "n": 10,
+      "repeat": 0,
+      "split": "setup"
+    },
+    {
+      "arm": "sol_probs",
+      "n": 10,
+      "repeat": 0,
+      "split": "setup"
+    }
+  ],
+  "errors": [
+    {
+      "arm": "jev",
+      "case_id": "710",
+      "error": "Jev choice is not a maximum-probability option",
+      "repeat": 0,
+      "split": "setup"
+    },
+    {
+      "arm": "sol_label",
+      "case_id": "710",
+      "error": "No valid Jev output available for disclosure",
+      "repeat": 0,
+      "split": "setup"
+    },
+    {
+      "arm": "sol_probs",
+      "case_id": "710",
+      "error": "No valid Jev output available for disclosure",
+      "repeat": 0,
+      "split": "setup"
+    },
+    {
+      "arm": "sol_alone",
+      "case_id": "376",
+      "error": "{\n  \"error\": {\n    \"message\": \"You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at 3:43 AM.\"\n  },\n  \"type\": \"turn.failed\"\n}",
+      "repeat": 0,
+      "split": "eval"
+    }
+  ],
+  "freeze_verified": true,
+  "missing_jobs": [],
+  "paid_cap_usd": 1.0,
+  "paid_cost_upper_bound_usd": 0.009449118,
+  "planned_jobs": 800,
+  "repeat_comparisons_per_arm": 40,
+  "saved_terminal_jobs": 800,
+  "setup_lock_verified": true,
+  "successful_jobs": 796
+}

@@ -1,0 +1,38 @@
+{
+  "dataset": "shzyk/DiagnosisArena",
+  "duplicates_removed": 0,
+  "provenance_limit": "Rows API is unversioned. Repository revision checked before/after; raw snapshot hash is the reproducibility authority.",
+  "raw_sha256": "d212ce7e5393f478e674e4f59eeafa0ef03f9b8cae69e6b71f90923e3c39fc48",
+  "repeat_case_ids": [
+    "730",
+    "202",
+    "846",
+    "200",
+    "706",
+    "437",
+    "543",
+    "668",
+    "817",
+    "422",
+    "89",
+    "362",
+    "426",
+    "576",
+    "601",
+    "766",
+    "458",
+    "265",
+    "526",
+    "407"
+  ],
+  "repository_revision": "7163704e580ba643647483307f64d426eef33ef0",
+  "retrieved_at_utc": "2026-10-02T04:57:32Z",
+  "seed": 42,
+  "sizes": {
+    "dev": 50,
+    "eval": 100,
+    "setup": 10
+  },
+  "source_count": 915,
+  "unique_count": 915
+}

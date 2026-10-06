@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "jev_model": "jev-1.13.0",
+  "sol_model": "gpt-6.1-sol",
+  "sol_transport": "codex_chatgpt_subscription",
+  "sol_reasoning_effort": "low",
+  "sol_timeout_seconds": 180,
+  "paid_cap_usd": 1.0,
+  "paid_cap_note": "Conservative pilot cap within the existing $15 TypeSafe balance; no new purchase."
+}

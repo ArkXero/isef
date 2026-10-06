@@ -1,0 +1,46 @@
+{
+  "events": [
+    {
+      "thread_id": "01a0fafa-387f-7731-aab1-31b14132a7a6",
+      "type": "thread.started"
+    },
+    {
+      "type": "turn.started"
+    },
+    {
+      "item": {
+        "id": "item_0",
+        "text": "{\"answer\":\"C\"}",
+        "type": "agent_message"
+      },
+      "type": "item.completed"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 15751,
+        "output_tokens": 15,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "note": "Nonmedical transport check; excluded from the research cohort.",
+  "prompt_sha256": "c0c1640603f0114ccbb4fc327131826339d118ca85397a1f66ace0f63c2dc6cb",
+  "result": {
+    "answer": "C",
+    "api_price_counterfactual_usd": 0.031652,
+    "cli_version": "codex-cli 0.159.3",
+    "estimated_paid_usd": 0,
+    "requested_model": "gpt-6.1-sol",
+    "transport": "codex_chatgpt_subscription",
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15751,
+      "output_tokens": 15,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

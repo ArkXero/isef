@@ -1,0 +1,11 @@
+{
+  "files": {
+    "/Users/ronitsingh/Library/CloudStorage/GoogleDrive-1683172@fcpsschools.net/Shared drives/ISEF/jev_pilot/analysis.py": "54c41cac0d875fead440ec17553e264c6d695fa46b031a8ae2176a9f20a97b3c",
+    "/Users/ronitsingh/Library/CloudStorage/GoogleDrive-1683172@fcpsschools.net/Shared drives/ISEF/jev_pilot/config.json": "34b04663677e4797455b577566d76672c819dfc0be97158f8d5967f5f50cec54",
+    "/Users/ronitsingh/Library/CloudStorage/GoogleDrive-1683172@fcpsschools.net/Shared drives/ISEF/jev_pilot/data/inference.json": "2f5e106caea4aa2b9207325445e43fa2e80a6b1c20d05d4da4206913c0b58604",
+    "/Users/ronitsingh/Library/CloudStorage/GoogleDrive-1683172@fcpsschools.net/Shared drives/ISEF/jev_pilot/data/manifest.json": "78b34a91476c122b23f67369f3d7fcb0a27f05f8f493486efc631b3cbc0b9fee",
+    "/Users/ronitsingh/Library/CloudStorage/GoogleDrive-1683172@fcpsschools.net/Shared drives/ISEF/jev_pilot/data/scorer.json": "be2865c695b7bbecf7d6811164ab876a1f41e9601b70632f720a1aba8a8a3231",
+    "/Users/ronitsingh/Library/CloudStorage/GoogleDrive-1683172@fcpsschools.net/Shared drives/ISEF/jev_pilot/pilot.py": "8bdbbcd7c36bd6a1707bfdb6de3702f7dbe6c673e96f7eeef4ade4ef748bad18"
+  },
+  "setup_jobs_sha256": "28bbd2aacbfc4ee2399db14b645f3a99188ce18700c4d9b3e7ecb128279710b6"
+}

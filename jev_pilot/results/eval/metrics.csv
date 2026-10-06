@@ -1,0 +1,6 @@
+arm,n,correct,accuracy,invalid,helpful,harmful,adopt_wrong_jev,reject_wrong_jev
+jev,100,45,0.45,0,3,36,55,0
+sol_alone,100,78,0.78,1,0,0,13,42
+sol_label,100,72,0.72,0,2,8,21,34
+sol_probs,100,64,0.64,0,3,17,29,26
+selective,100,78,0.78,1,0,0,13,42

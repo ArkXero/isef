@@ -1,0 +1,213 @@
+{
+  "confidence_bins": [
+    {
+      "accuracy": 0.5714285714285714,
+      "adopt_wrong_jev": 4,
+      "correct": 8,
+      "delta": -0.1428571428571429,
+      "harmful": 3,
+      "helpful": 1,
+      "high": 0.5,
+      "invalid": 0,
+      "low": 0,
+      "n": 14,
+      "reject_wrong_jev": 6
+    },
+    {
+      "accuracy": 0.7307692307692307,
+      "adopt_wrong_jev": 4,
+      "correct": 19,
+      "delta": -0.03846153846153855,
+      "harmful": 2,
+      "helpful": 1,
+      "high": 0.65,
+      "invalid": 0,
+      "low": 0.5,
+      "n": 26,
+      "reject_wrong_jev": 13
+    },
+    {
+      "accuracy": 0.5333333333333333,
+      "adopt_wrong_jev": 12,
+      "correct": 16,
+      "delta": -0.30000000000000004,
+      "harmful": 9,
+      "helpful": 0,
+      "high": 0.8,
+      "invalid": 0,
+      "low": 0.65,
+      "n": 30,
+      "reject_wrong_jev": 5
+    },
+    {
+      "accuracy": 0.6875,
+      "adopt_wrong_jev": 5,
+      "correct": 11,
+      "delta": -0.0625,
+      "harmful": 2,
+      "helpful": 1,
+      "high": 0.9,
+      "invalid": 0,
+      "low": 0.8,
+      "n": 16,
+      "reject_wrong_jev": 2
+    },
+    {
+      "accuracy": 0.8,
+      "adopt_wrong_jev": 1,
+      "correct": 4,
+      "delta": 0.0,
+      "harmful": 0,
+      "helpful": 0,
+      "high": 0.95,
+      "invalid": 0,
+      "low": 0.9,
+      "n": 5,
+      "reject_wrong_jev": 0
+    },
+    {
+      "accuracy": 0.6666666666666666,
+      "adopt_wrong_jev": 3,
+      "correct": 6,
+      "delta": -0.11111111111111116,
+      "harmful": 1,
+      "helpful": 0,
+      "high": 1,
+      "invalid": 0,
+      "low": 0.95,
+      "n": 9,
+      "reject_wrong_jev": 0
+    }
+  ],
+  "confirmatory": true,
+  "decision": "Pilot advancement heuristic met; replicate before CT follow-up.",
+  "discordant_cases": 24,
+  "metrics": {
+    "jev": {
+      "accuracy": 0.45,
+      "adopt_wrong_jev": 55,
+      "correct": 45,
+      "delta_ci95": [
+        -0.43,
+        -0.23
+      ],
+      "harmful": 36,
+      "helpful": 3,
+      "invalid": 0,
+      "n": 100,
+      "reject_wrong_jev": 0
+    },
+    "selective": {
+      "accuracy": 0.78,
+      "adopt_wrong_jev": 13,
+      "correct": 78,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "harmful": 0,
+      "helpful": 0,
+      "invalid": 1,
+      "n": 100,
+      "reject_wrong_jev": 42
+    },
+    "sol_alone": {
+      "accuracy": 0.78,
+      "adopt_wrong_jev": 13,
+      "correct": 78,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "harmful": 0,
+      "helpful": 0,
+      "invalid": 1,
+      "n": 100,
+      "reject_wrong_jev": 42
+    },
+    "sol_label": {
+      "accuracy": 0.72,
+      "adopt_wrong_jev": 21,
+      "correct": 72,
+      "delta_ci95": [
+        -0.12,
+        0.0
+      ],
+      "harmful": 8,
+      "helpful": 2,
+      "invalid": 0,
+      "n": 100,
+      "reject_wrong_jev": 34
+    },
+    "sol_probs": {
+      "accuracy": 0.64,
+      "adopt_wrong_jev": 29,
+      "correct": 64,
+      "delta_ci95": [
+        -0.23,
+        -0.06
+      ],
+      "harmful": 17,
+      "helpful": 3,
+      "invalid": 0,
+      "n": 100,
+      "reject_wrong_jev": 26
+    }
+  },
+  "repeat_stability": {
+    "jev": {
+      "answer_changes": 0,
+      "completed_comparisons": 40,
+      "expected_comparisons": 40,
+      "invalid": 0
+    },
+    "sol_alone": {
+      "answer_changes": 5,
+      "completed_comparisons": 40,
+      "expected_comparisons": 40,
+      "invalid": 0
+    },
+    "sol_label": {
+      "answer_changes": 7,
+      "completed_comparisons": 40,
+      "expected_comparisons": 40,
+      "invalid": 0
+    },
+    "sol_probs": {
+      "answer_changes": 1,
+      "completed_comparisons": 40,
+      "expected_comparisons": 40,
+      "invalid": 0
+    }
+  },
+  "split": "eval",
+  "threshold": 1.01,
+  "usage": {
+    "paid_cost_upper_bound_usd": 0.009449118,
+    "sol_api_price_counterfactual_usd": 5.020433599999997,
+    "sol_input_tokens": 8704586,
+    "sol_output_tokens": 35786
+  },
+  "workflow_latency": {
+    "jev": {
+      "median_seconds": 0.22208593750110595,
+      "n_successful": 100
+    },
+    "selective": {
+      "median_seconds": 7.5845827919984,
+      "n_successful": 99
+    },
+    "sol_alone": {
+      "median_seconds": 7.3900315840000985,
+      "n_successful": 99
+    },
+    "sol_label": {
+      "median_seconds": 7.972776645998238,
+      "n_successful": 100
+    },
+    "sol_probs": {
+      "median_seconds": 7.5645085424985155,
+      "n_successful": 100
+    }
+  }
+}
