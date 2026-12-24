@@ -9,6 +9,8 @@ Internal research code, evidence, and planning references for a student ISEF pro
 - [Pilot protocol and commands](jev_pilot/README.md).
 - [Completed pilot status](jev_pilot/STATUS.md).
 - [Held-out interpretation](jev_pilot/results/eval/interpretation.md), [primary metrics](jev_pilot/results/eval/metrics.json), [quota-error sensitivity](jev_pilot/results/eval/quota_sensitivity.json), and [coverage verification](jev_pilot/results/eval/verification.json).
+- [Offline MedSG-Bench runner](agent_benchmark/README.md) for the separate image-grounding setup and BodyMaps access checks.
+- [Isolated CT benchmark runner](ct_benchmark/README.md) and its [status](ct_benchmark/STATUS.md) for testing GPT and Claude models on the CT-only cases.
 
 ## Saved pilot evidence
 

@@ -1,0 +1,92 @@
+{
+  "medsg/Task1.json": {
+    "url": "https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench/resolve/4fa0c0dafed69b50d8e928ac52d63de5d2481ab8/MedSG-Bench/Task1.json",
+    "size": 581862,
+    "git_blob_sha1": "966e84c165a7e12666044b83355907abfab2c647"
+  },
+  "medsg/Task1.zip": {
+    "url": "https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench/resolve/4fa0c0dafed69b50d8e928ac52d63de5d2481ab8/MedSG-Bench/Task1.zip",
+    "size": 120906779,
+    "sha256": "ae46426adcbc4da8bb3f695bbaeccc99070964a0ae58ad52a4c1725bec9e5f05"
+  },
+  "medsg/Task2.json": {
+    "url": "https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench/resolve/4fa0c0dafed69b50d8e928ac52d63de5d2481ab8/MedSG-Bench/Task2.json",
+    "size": 676575,
+    "git_blob_sha1": "af06c18ba44a8b5c23e04b1cc6439ca2e2f67d03"
+  },
+  "medsg/Task2.zip": {
+    "url": "https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench/resolve/4fa0c0dafed69b50d8e928ac52d63de5d2481ab8/MedSG-Bench/Task2.zip",
+    "size": 137347287,
+    "sha256": "cba4f78a2c06d9feee63e45e1160059ca4daf4ba41c53038f8041f7079a95326"
+  },
+  "medsg/Task3.json": {
+    "url": "https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench/resolve/4fa0c0dafed69b50d8e928ac52d63de5d2481ab8/MedSG-Bench/Task3.json",
+    "size": 946675,
+    "git_blob_sha1": "4bdd540e50a8d73398b5782e3a13e4ad4e6924b9"
+  },
+  "medsg/Task3.zip": {
+    "url": "https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench/resolve/4fa0c0dafed69b50d8e928ac52d63de5d2481ab8/MedSG-Bench/Task3.zip",
+    "size": 73370990,
+    "sha256": "5cb97b2525393ac537f501c4ebc3f5c480268c73aba992c923385ff4b4d59cdf"
+  },
+  "medsg/Task4.json": {
+    "url": "https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench/resolve/4fa0c0dafed69b50d8e928ac52d63de5d2481ab8/MedSG-Bench/Task4.json",
+    "size": 967224,
+    "git_blob_sha1": "f86c853c02fd91430a58d68c860e4e67e7d1eccc"
+  },
+  "medsg/Task4.zip": {
+    "url": "https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench/resolve/4fa0c0dafed69b50d8e928ac52d63de5d2481ab8/MedSG-Bench/Task4.zip",
+    "size": 203476669,
+    "sha256": "52d100ef81ded4ba55a2b1edc595d8d66fb0446dbe4b887ceb829287bbc02602"
+  },
+  "medsg/Task5.json": {
+    "url": "https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench/resolve/4fa0c0dafed69b50d8e928ac52d63de5d2481ab8/MedSG-Bench/Task5.json",
+    "size": 557784,
+    "git_blob_sha1": "696eea89053b312a3201871aeea93c95ad1332a6"
+  },
+  "medsg/Task5.zip": {
+    "url": "https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench/resolve/4fa0c0dafed69b50d8e928ac52d63de5d2481ab8/MedSG-Bench/Task5.zip",
+    "size": 58928590,
+    "sha256": "63a8f0d70d898988ba11c6b3fd472bd25697d9760acfec97dbb66270daafb85b"
+  },
+  "medsg/Task6.json": {
+    "url": "https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench/resolve/4fa0c0dafed69b50d8e928ac52d63de5d2481ab8/MedSG-Bench/Task6.json",
+    "size": 865700,
+    "git_blob_sha1": "e689003910facce8d95323a6a93e2e55cea53189"
+  },
+  "medsg/Task6.zip": {
+    "url": "https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench/resolve/4fa0c0dafed69b50d8e928ac52d63de5d2481ab8/MedSG-Bench/Task6.zip",
+    "size": 109950735,
+    "sha256": "34e9812665339c813905823d1a8b1ade024b2c3f1c62128416be65cb5c83a040"
+  },
+  "medsg/Task7.json": {
+    "url": "https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench/resolve/4fa0c0dafed69b50d8e928ac52d63de5d2481ab8/MedSG-Bench/Task7.json",
+    "size": 1631937,
+    "git_blob_sha1": "8533caebc605b0deb3e9cf28b8bbb842d25ae9c7"
+  },
+  "medsg/Task7.zip": {
+    "url": "https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench/resolve/4fa0c0dafed69b50d8e928ac52d63de5d2481ab8/MedSG-Bench/Task7.zip",
+    "size": 217961398,
+    "sha256": "e540648e2f7df187fbce0cf36acb117156941be381364c094053258d60cca5bd"
+  },
+  "medsg/Task8.json": {
+    "url": "https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench/resolve/4fa0c0dafed69b50d8e928ac52d63de5d2481ab8/MedSG-Bench/Task8.json",
+    "size": 1179893,
+    "git_blob_sha1": "50bc235e4083a50276637430586aa4fa03f740cb"
+  },
+  "medsg/Task8.zip": {
+    "url": "https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench/resolve/4fa0c0dafed69b50d8e928ac52d63de5d2481ab8/MedSG-Bench/Task8.zip",
+    "size": 146926083,
+    "sha256": "36be54e69e078f48a550316d9f41c1cff4b54a6014eba3d012de65d04808c457"
+  },
+  "models/Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf": {
+    "url": "https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/resolve/5037fcf163dd95d1e41d1974465f0898ed108ca2/Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
+    "size": 1929901056,
+    "sha256": "d02fe9b69ad8cadbbd228e387667af66612c44bed29ffc8eb1e7caf9ac486c12"
+  },
+  "models/mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf": {
+    "url": "https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/resolve/5037fcf163dd95d1e41d1974465f0898ed108ca2/mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf",
+    "size": 844757728,
+    "sha256": "980c9b2f78c04e6cff93d277ada09e768394f112d75db3b4e9dea8a69f9fb904"
+  }
+}

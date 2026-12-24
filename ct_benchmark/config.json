@@ -1,0 +1,27 @@
+{
+  "models": [
+    {"provider": "codex", "name": "gpt-6.3-astra"},
+    {"provider": "codex", "name": "gpt-6.2-sol"},
+    {"provider": "codex", "name": "gpt-6.1-terra"},
+    {"provider": "codex", "name": "gpt-6-luna"},
+    {"provider": "claude", "name": "claude-opus-5-6"},
+    {"provider": "claude", "name": "claude-sonnet-5-6"},
+    {"provider": "claude", "name": "claude-sonnet-5-5"},
+    {"provider": "claude", "name": "claude-haiku-5-5"}
+  ],
+  "local_model": "qwen2.5-vl-3b-q4-local",
+  "allowed_hosts": {"claude": ["api.anthropic.com"], "codex": ["chatgpt.com", "auth.openai.com"]},
+  "system_prompt": "Answer the question about the attached images. The images are given in order. Reply only in the requested format.",
+  "seed": 20261223,
+  "block_size": 50,
+  "timeout_seconds": 240,
+  "sample_effort": "medium",
+  "shards": {"A": "1-43", "B": "44-86"},
+  "decisions": {
+    "effort": "medium",
+    "primary_score": "lenient",
+    "bootstrap_unit": "volume",
+    "blocks": "1-86",
+    "dataset_terms_confirmed": true
+  }
+}
