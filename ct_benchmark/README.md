@@ -42,34 +42,20 @@ Tests: `python3 -m unittest discover -s ct_benchmark -v`
 
 ## Four plans, two shards
 
-Every model answers every case once. The cases are split so that each shard uses one Claude plan and one Codex plan.
+Every model answers every case once. Shard A uses one Claude plan and one Codex plan on the main machine. Shard B is split between two teammates, one per provider, who can work on separate Macs at different times.
 
-| Shard | Blocks | Cases | Requests per provider |
-|---|---|---:|---:|
-| A (main machine) | 1-43 | 2,150 | 8,600 |
-| B (other two plans) | 44-86 | 2,129 | 8,516 |
+| Part | Blocks | Cases per model | Requests | Instructions |
+|---|---|---:|---:|---|
+| A, both providers (main machine) | 1-43 | 2,150 | 17,200 | `run --shard A` |
+| B, Claude plan | 44-86 | 2,129 | 8,516 | [SHARD_B_CLAUDE.md](SHARD_B_CLAUDE.md) |
+| B, Codex plan | 44-86 | 2,129 | 8,516 | [SHARD_B_CODEX.md](SHARD_B_CODEX.md) |
 
-To run shard B on another Apple silicon Mac:
-
-1. Install Docker Desktop, Python 3.11 or newer, and the Codex and Claude CLIs. Open this shared ISEF folder in a terminal. Do not edit `ct_benchmark/`, because the lock covers it.
-2. Run `python3 agent_benchmark/benchmark.py prepare`. It downloads and verifies about 4 GB.
-3. Each account holder creates their own login using the steps above. Do not copy login files between people or machines.
-4. Run these in order:
+When both teammates have finished, combine their ledgers on the main machine:
 
 ```sh
-python3 ct_benchmark/ct.py prepare
-python3 ct_benchmark/ct.py doctor
-python3 ct_benchmark/ct.py capture
-python3 ct_benchmark/ct.py live
-python3 ct_benchmark/ct.py run --shard B
-```
-
-If the two plans are on different machines, add `--provider claude` or `--provider codex` to `live` and `run` on each one.
-
-When shard B has finished, copy its `runs/evaluation-B/run.sqlite` to the main machine and combine the results:
-
-```sh
-python3 ct_benchmark/ct.py report --ledger ~/Downloads/evaluation-B.sqlite
+python3 ct_benchmark/ct.py report \
+  --ledger ~/Downloads/evaluation-B-claude.sqlite \
+  --ledger ~/Downloads/evaluation-B-codex.sqlite
 ```
 
 The report rejects a ledger from a different protocol, or any case answered twice. Never run the same shard and provider on two machines.

@@ -2,7 +2,7 @@
 
 Last updated: December 23, 2026.
 
-**The protocol is frozen and ready to run. No CT case has been sent to any cloud model.**
+**The protocol is frozen. Shard A started on the main machine on December 23, 2026 and is still running. Shard B has not started.**
 
 | Check | Result |
 |---|---|
@@ -39,8 +39,8 @@ After the sample, the code gained shards and portable locking. The tests, `docto
 
 ## Next
 
-1. Main machine: `python3 ct_benchmark/ct.py run --shard A`
-2. Other two plans: follow "Four plans, two shards" in [README.md](README.md), then run shard B.
-3. Combine both ledgers with `report --ledger`.
+1. Main machine: finish `python3 ct_benchmark/ct.py run --shard A`. Repeat the command to resume after a pause.
+2. Teammates: run shard B from [SHARD_B_CLAUDE.md](SHARD_B_CLAUDE.md) and [SHARD_B_CODEX.md](SHARD_B_CODEX.md).
+3. Combine both teammates' ledgers with `report --ledger`, as shown in [README.md](README.md).
 
-Shard B has not been tested on a second machine.
+The shard B split was rehearsed on the main machine with one login check per provider, a local copy of the code and fake model replies. Block 86 ran, resumed without repeats and merged from two ledgers. It has not been tested on a second machine.
