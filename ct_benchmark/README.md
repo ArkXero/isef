@@ -1,6 +1,6 @@
 # Isolated CT benchmark runner
 
-Runs GPT and Claude models, through their subscription CLIs, on the CT-only part of the public [MedSG-Bench](https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench) release. Each question goes to a fresh, sealed container. See [STATUS.md](STATUS.md) for what has been done so far.
+Runs GPT and Claude models, through their subscription CLIs, on the CT-only part of the public [MedSG-Bench](https://huggingface.co/datasets/MedSG-Bench/MedSG-Bench) release. Each question goes to a fresh, sealed container. See [STATUS.md](STATUS.md) for what has been done so far, and [SYSTEM_RECORD.md](SYSTEM_RECORD.md) for how the system was built and how collection works.
 
 Requires Docker Desktop, Python 3.11 or newer, and the assets staged by `agent_benchmark/benchmark.py prepare`. The container image targets Apple silicon (Linux arm64).
 

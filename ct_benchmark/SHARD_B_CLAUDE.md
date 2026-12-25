@@ -2,7 +2,7 @@
 
 You run blocks 44-86 on the four Claude models, using your own Claude plan. That is 2,129 cases per model, or 8,516 requests. Your teammate runs the same blocks on the Codex models. You do not need a Codex login, and the two of you can start at different times.
 
-Expect about 8 hours of running time, plus pauses whenever your plan reaches a usage limit. The run will use a lot of your allowance.
+Expect about 9 hours of running time, plus pauses whenever your plan reaches a usage limit. The run will use a lot of your allowance.
 
 ## 1. Install
 
