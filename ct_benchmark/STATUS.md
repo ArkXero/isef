@@ -1,8 +1,8 @@
 # CT benchmark status
 
-Last updated: December 24, 2026.
+Last updated: December 25, 2026.
 
-**The protocol is frozen. Shard A is complete: 17,200 of 17,200 requests answered. No shard B results have been received, and nothing has been scored.**
+**The protocol is frozen. Shard A is complete: 17,200 of 17,200 requests answered. The Claude half of shard B is also complete: 8,516 of 8,516. The Codex half has not been received, and nothing has been scored.**
 
 The full development and collection history is in [SYSTEM_RECORD.md](SYSTEM_RECORD.md).
 
@@ -41,7 +41,7 @@ After the sample, the code gained shards and portable locking. The tests, `docto
 
 ## Next
 
-1. Teammates: run shard B from [SHARD_B_CLAUDE.md](SHARD_B_CLAUDE.md) and [SHARD_B_CODEX.md](SHARD_B_CODEX.md).
-2. Combine both teammates' ledgers with `report --ledger`, as shown in [README.md](README.md).
+1. Codex teammate: run the other half of shard B from [SHARD_B_CODEX.md](SHARD_B_CODEX.md). The Claude half was run on the main Mac, so nobody should run [SHARD_B_CLAUDE.md](SHARD_B_CLAUDE.md) again.
+2. Combine both shard B ledgers with `report --ledger`, as shown in [README.md](README.md).
 
 The shard B split was rehearsed on the main machine with one login check per provider, a local copy of the code and fake model replies. Block 86 ran, resumed without repeats and merged from two ledgers. It has not been tested on a second machine.

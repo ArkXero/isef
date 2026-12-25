@@ -172,6 +172,9 @@ All of this took place on December 23, 2026, unless noted.
 | 8:41 PM | The frozen protocol was committed to Git as `411a925`. |
 | 10:04 PM | Guides for the two shard B teammates were committed as `2bac2ab` and pushed to GitHub. |
 | December 24, 11:51 AM | Shard A finished. |
+| December 25, 3:42 AM | The Claude half of shard B started on the main Mac. |
+| December 25, 9:15 AM | It paused at the 5-hour usage limit, and was resumed at 11:57 AM. |
+| December 25, 3:21 PM | The Claude half of shard B finished. |
 
 **Order of locking and committing:** the lock was created 35 minutes before the first CT case was sent, but the Git commit was made about one minute after collection started. The lock's own timestamp and the copy inside the ledger are the evidence for the earlier time. The Git history alone does not show it.
 
@@ -212,12 +215,27 @@ Times cover the CLI request, including its startup. Token counts are as reported
 
 All 8,600 Claude replies reported the requested model. Codex does not report which model answered.
 
+### Shard B, Claude half
+
+- **Period:** December 25, 3:42 AM to 3:21 PM, including a pause of 2 hours 42 minutes at the usage limit.
+- **Requests:** 8,516 answered, 2,129 for each model, with none repeated. One further request was rejected by the usage limit before any answer (claude-sonnet-5-6, block 70). It was sent again after the reset, as the protocol allows.
+- **Machine and account:** the main Mac and its saved Claude login, the same as shard A. The original plan was for a teammate to run this half on their own plan.
+
+| Model | Median seconds | 95th percentile |
+|---|---:|---:|
+| claude-opus-5-6 | 3.2 | 7.8 |
+| claude-sonnet-5-6 | 3.1 | 7.3 |
+| claude-sonnet-5-5 | 3.3 | 6.2 |
+| claude-haiku-5-5 | 3.4 | 6.5 |
+
 ## 12. Evidence and where it is kept
 
 | Evidence | Location |
 |---|---|
 | Code, case list and lock | This folder, and `main` in the private GitHub repository |
 | Shard A ledger | `~/Library/Application Support/ISEF/ct_benchmark/runs/evaluation-A/run.sqlite` |
+| Shard B Claude ledger | `runs/evaluation-B/run.sqlite` in the same storage folder |
+| Ledger backups | `ct_benchmark_ledgers/`, which is kept out of Git |
 | Usage sample and offline test | `runs/sample-medium/` and `runs/local-check/` in the same storage folder |
 | Isolation results | `gates/`, `captures/` and `live/` in the same storage folder |
 
@@ -226,8 +244,9 @@ Checksums (SHA-256):
 - Frozen setup fingerprint: `f04dabc76281b1a53c47b5932fa229ac47b7ad22797e400a5e2468074f8851f1`
 - Case list: `14dee29d8d033f9eea60fa43561eac6016f2b2175243241f5b7de0a1b88d0403`
 - Completed shard A ledger: `c7d33de8cfc895f7c50b35de18e93fa70ef89bb4cfdfba0ce48a631b5b094323`
+- Completed shard B Claude ledger: `792d073c43557da3b36373d5113c3d93207ac5ee48178656690b72b66de87939`
 
-The ledger checksum was taken before scoring. A later mismatch means the file changed.
+The ledger checksums were taken before scoring. A later mismatch means the file changed.
 
 ## 13. Known limits
 
@@ -236,7 +255,7 @@ The ledger checksum was taken before scoring. A later mismatch means the file ch
 - Model names are aliases. A provider could change the model behind one during collection.
 - "Medium" effort is each provider's own setting and may not mean equal computation.
 - Models ran in a fixed order within each block, so each was tested at slightly different times.
-- Shard B will run on different days, machines and accounts.
+- Shard B runs on different days from shard A. Its Codex half will also use a different machine and account.
 - The CLIs add small, different pieces of text (section 5).
 - A few CT cases may be missed or mislabelled, because selection relies on filenames.
 - Results describe these models through these tools. They are not clinical validation.
@@ -249,7 +268,7 @@ Claude Code and Codex are also the tools used to reach the tested models, and th
 
 ## 15. Still to do
 
-- [ ] Shard B, Claude: add dates, machine, request counts, failures and ledger checksum
+- [x] Shard B, Claude: recorded in sections 11 and 12
 - [ ] Shard B, Codex: add the same details
 - [ ] Offline Qwen baseline on the CT cases: not started
 - [ ] Combine the ledgers and score them, then record the date and command here

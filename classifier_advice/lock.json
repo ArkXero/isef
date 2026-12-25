@@ -1,0 +1,67 @@
+{
+  "locked_at": "2026-12-25T21:53:54.090828+00:00",
+  "code": {
+    "advise.py": "861342eba6587d87af590aab2a7c4cfc32b1224058b4b45ddf4a47a014206026",
+    "experiment.py": "16e31a1d3b81304c0804eadfa5bba8ba780343e9381fc928fe4bdf5c7e9cab4d"
+  },
+  "config": {
+    "classifiers": {
+      "jev": {
+        "model": "jev-1.16.0",
+        "usd_per_million_input": 0.042,
+        "max_tokens": 64000
+      },
+      "openai": {
+        "model": "gpt-6-luna",
+        "usd_per_million_input": 0.125,
+        "max_tokens": 64000
+      }
+    },
+    "paid_cap_usd": 5.0,
+    "trial_cap_usd": 1.0,
+    "grid": 4,
+    "canvas": 336,
+    "smallest_side": 280,
+    "border_rgb": [
+      128,
+      128,
+      128
+    ],
+    "classifier_instructions": "The question asks for the location of one target in one of the images. In which cell of a 4 by 4 grid over that image is the centre of the target? Rows are counted from the top and columns from the left. Small images have a plain grey border added around them. The grid and any coordinates in the question cover only the original image, not the border.",
+    "advice_sentence": "An automated classifier placed the centre of the target in row {row}, column {column} of a 4 by 4 grid over the requested image (rows from the top, columns from the left), with probability {probability:.2f}. This may be wrong.",
+    "seed": 20261225,
+    "blocks": "1-20",
+    "recheck_blocks": [
+      1,
+      11
+    ],
+    "shards": {
+      "A": {
+        "blocks": "1-10",
+        "providers": [
+          "claude",
+          "codex"
+        ]
+      },
+      "B": {
+        "blocks": "11-20",
+        "providers": [
+          "codex"
+        ]
+      },
+      "C": {
+        "blocks": "11-20",
+        "providers": [
+          "claude"
+        ]
+      }
+    },
+    "trial_cases_per_task": 10,
+    "trial_repeats": 20,
+    "trial_model_cases": 5,
+    "data_terms_confirmed": true,
+    "design_approved": true
+  },
+  "advice": "0edf1fcd203a3ba2c1f0deb18ac252315abd71d8659462d0985d71b9eaa9e19a",
+  "benchmark_lock": "c24511053adb76aa1793556a664246ab925afa95593b7d1666f437afd1fc6651"
+}
